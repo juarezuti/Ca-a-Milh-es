@@ -1,0 +1,5 @@
+{
+  "name": "Caça-Milhões",
+  "description": "An application for a lottery group to manage and check their Mega-Sena bets. An administrator can upload contests, participants, and bets, and members can check the results.",
+  "requestFramePermissions": []
+}
